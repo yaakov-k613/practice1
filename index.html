@@ -1,12 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Practice1</title>
-    <link rel="stylesheet" href="./css/styles.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Practice1 - Form</title>
+  <link rel="stylesheet" href="./css/styles.css" />
 </head>
 <body>
-    <div class="card">Hello!</div>
-</body>
-</html>
+  <main class="container">
+    <h1>Sign up</h1>
+
+    <!-- form layout uses the provided CSS classes: form, .name, .email, button -->
+    <form action="#" method="post"> <!--
+  Form submission:
+  - action="#" is a placeholder; replace with the real endpoint (e.g. "/signup") or use action="" to submit to the current page.
+  - method="post" sends form fields in the request body (preferred for creating/updating and keeping data out of the URL).
+  - Remember to handle the POST on the server and add CSRF protection and proper validation.
+-->
+<!-- Container for the name field; targeted by CSS .name for layout and sizing -->
+<div class="name">
+  <!-- Label for the name input; 'for' connects to the input's id for accessibility -->
+  <label for="fullName">Name</label>
+  <!-- Text input for the user's full name:
+       - id matches the label's for attribute
+       - name is the key sent with the form
+       - placeholder shows example text
+       - required prevents empty submission -->
+  <input id="fullName" name="name" type="text" placeholder="Your Name" required />
+</div>
+
+<!-- Container for the email field; targeted by CSS .email for layout and sizing -->
+<div class="email">
+  <!-- Label for the email input; links to the input via for/id -->
+  <label for="emailAddr">Email</label>
+  <!-- Email input:
+       - type="email" enables browser validation and mobile email keyboard
+       - id matches the label
+       - name is the form key
+       - placeholder shows example address
+       - required enforces a value before submit -->
+  <input id="emailAddr" name="email" type="email" placeholder="you@example.com" required />
+</div>
+
+<!-- Submit button for the form; styled by button selector and sends the form when clicked -->
+<button type="submit">Submit</button>
+<!-- End of the form element --e="submit">Submit</button>-->
+    </form>
